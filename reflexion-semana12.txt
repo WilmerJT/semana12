@@ -1,0 +1,13 @@
+Durante este curso aprendí que la tecnología puede ser una herramienta muy importante 
+para fortalecer la participación ciudadana y la organización comunitaria cuando se 
+utiliza de manera responsable. Comprendí la importancia de diseñar plataformas sencillas,
+ accesibles y centradas en las necesidades de las personas. También aprendí que una buena
+ organización de la información, mediante bases de datos y procesos de autenticación, 
+ayuda a proteger la privacidad y la seguridad de los usuarios. Además, entendí que la 
+automatización con herramientas como n8n y Telegram puede facilitar el seguimiento de 
+reportes y mejorar la comunicación con la comunidad. Otro aprendizaje importante fue 
+aplicar el principio de minimización de datos, solicitando únicamente la información 
+necesaria y con el consentimiento de las personas. Finalmente, comprendí que la 
+tecnología por sí sola no fortalece la democracia; debe ser inclusiva, transparente y 
+segura para generar confianza y contribuir a una participación ciudadana más activa y 
+organizada.

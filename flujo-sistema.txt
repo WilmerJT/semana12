@@ -1,0 +1,14 @@
+1. Un ciudadano ingresa a la plataforma e inicia sesión para acceder a las funciones
+ disponibles.
+2. El ciudadano crea una nueva causa ingresando el título, la descripción y la 
+información necesaria para la petición.
+3. La causa queda registrada en la base de datos y se publica para que otros ciudadanos
+ puedan consultarla.
+4. Los ciudadanos interesados pueden apoyar la causa mediante el botón de apoyo, y el
+ sistema registra cada participación.
+5. El sistema actualiza automáticamente el contador de apoyos para mostrar el respaldo
+ que ha recibido la causa.
+6. Cuando la causa cumple las condiciones establecidas, el sistema genera un documento
+ PDF con la petición y la información necesaria para presentarla ante la entidad correspondiente.
+7. El coordinador o administrador puede hacer seguimiento al estado de la causa y 
+revisar los reportes relacionados desde la plataforma.

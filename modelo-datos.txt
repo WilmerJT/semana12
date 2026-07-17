@@ -1,0 +1,24 @@
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+
+Propósito:
+Guardar la información de cada causa o petición creada por los ciudadanos para que
+ pueda ser consultada, recibir apoyos y hacer seguimiento a su estado.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- nombre
+- fecha
+
+Propósito:
+Registrar los apoyos que recibe cada causa, identificando la causa apoyada y la fecha
+ del apoyo para medir la participación de la comunidad.

@@ -1,0 +1,12 @@
+Evento:
+Se registra una nueva causa en la plataforma comunitaria.
+
+Mensaje:
+"Nueva causa creada en la plataforma. Ingrese para revisarla y realizar el seguimiento 
+correspondiente."
+
+Información que no debe enviarse por seguridad:
+No se deben enviar nombres completos, documentos de identidad, teléfonos, direcciones,
+ correos electrónicos, comentarios sensibles, contraseñas, tokens, claves API ni ningún
+ otro dato personal de los ciudadanos. La notificación solo debe informar que existe 
+una nueva causa, protegiendo la privacidad de la comunidad.
